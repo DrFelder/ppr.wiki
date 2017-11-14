@@ -17,6 +17,7 @@ Mark work in progress commits as *WIP*!
 *EXAMPLES:* 
 - BUGFIX PPR-17 Added war to .gitignore
 - TASK PPR-14 Implemented database connection
+- WIP TASK PPR-14 Implementing database connection
 
 ### Branch names:
 UpperCamelCase, seperate data using "_"
