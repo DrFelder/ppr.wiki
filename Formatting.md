@@ -1,11 +1,11 @@
-###This is the basic ruleset that you have to live by:
+### This is the basic ruleset that you have to live by:
 - Copyright in every file
 - Spaces instead of tabs
 - Newline at the end of every file
 - UTF-8 encoding
 - No empty lines between brackets
 
-###Commit names:
+### Commit names:
 Mark work in progress commits as *WIP*!
 - Identifier
   - TASK | FEATURE | BUGFIX
@@ -18,7 +18,7 @@ Mark work in progress commits as *WIP*!
 - BUGFIX PPR-17 Added war to .gitignore
 - TASK PPR-14 Implemented database connection
 
-###Branch names:
+### Branch names:
 UpperCamelCase, seperate data using "_"
 - Ticket ID
   - _PROJECTID_-_NUMBER_
